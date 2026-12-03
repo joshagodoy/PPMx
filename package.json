@@ -47,6 +47,12 @@
     "@azure/cosmos": "^4.1.1",
     "@fontsource/pt-serif": "^5.1.0",
     "@fontsource/ubuntu": "^5.1.0",
+    "@turf/area": "^7.5.1",
+    "@turf/boolean-point-in-polygon": "^7.5.1",
+    "@turf/buffer": "^7.5.1",
+    "@turf/difference": "^7.5.1",
+    "@turf/helpers": "^7.5.1",
+    "@turf/point-to-line-distance": "^7.5.1",
     "dotenv": "^16.4.5",
     "https": "^1.0.0",
     "maplibre-gl": "^4.6.0",
@@ -54,5 +60,10 @@
     "smui-theme": "^7.0.0",
     "svelte-maplibre": "^0.9.13",
     "svelte-material-ui": "^7.0.0"
+  },
+  "allowScripts": {
+    "@sveltejs/kit@2.5.25": true,
+    "esbuild@0.21.5": true,
+    "svelte-preprocess@5.1.4": true
   }
 }
